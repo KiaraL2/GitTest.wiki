@@ -78,10 +78,28 @@ h : 40px
 140*40px , radius : 10
 
 Color : 
-### 검색박스
-전체 700*200px
-검색바 320*40px
+### 검색전체창
+box-sizing: border-box;
+
+position: absolute;
+width: 700px;
+height: 200px;
+left: 387px;
+top: 294px;
+
+border: 3px solid #4CAF50;
+border-radius: 30px;
+
+/* 검색미니창 */
+
+position: absolute;
+width: 320px;
+height: 40px;
+left: calc(50% - 320px/2 - 111px);
+top: 420px;
+
 버튼 100*40px
+
 
 ## font
 ### 헤더메뉴
