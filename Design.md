@@ -131,7 +131,7 @@ box {
   font-size: 24px;
 }
 
-.header-menu.selected {
+선택된 메뉴 {
   font-weight: bold;
 }
 
