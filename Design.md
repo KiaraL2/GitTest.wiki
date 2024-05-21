@@ -157,7 +157,7 @@ box {
 
 
 
-## font
+## font (family,style 등 추가해야함)
 헤더 메뉴 {
   font-size: 24px;
   font-weight: bold;
