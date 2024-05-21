@@ -1,6 +1,9 @@
 # 기능별
 ## Header
-녹녹 로고 사이즈 : 130*130
+logo {
+  width: 130px;
+  height: 130px;
+}
 ### 헤더메뉴
 Size : 24
 
