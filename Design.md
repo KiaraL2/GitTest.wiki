@@ -160,9 +160,6 @@ box {
 ## font
 헤더 메뉴 {
   font-size: 24px;
-}
-
-선택된 메뉴 {
   font-weight: bold;
 }
 
