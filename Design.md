@@ -127,12 +127,24 @@ box {
 
 
 ## font
-### 헤더메뉴
-Size : 24
-선택된 메뉴 Bold
-로그인,로그아웃,회원가입,마이페이지 : 16
-### 헤더 텍스트
-Size : 32
-### 완료페이지
-Size : 36
-Bold
+헤더 메뉴 {
+  font-size: 24px;
+}
+
+.header-menu.selected {
+  font-weight: bold;
+}
+
+로그인, 로그아웃, 회원가입, 마이페이지
+ {
+  font-size: 16px;
+}
+
+헤더 텍스트 {
+  font-size: 32px;
+}
+
+완료 페이지 {
+  font-size: 36px;
+  font-weight: bold;
+}
