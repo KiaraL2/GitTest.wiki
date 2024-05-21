@@ -3,6 +3,8 @@
 logoImg {
   width: 130px;
   height: 130px;
+  left: 200px;
+  top: 80px;
 }
 ### 헤더메뉴
 Size : 24
