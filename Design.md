@@ -40,7 +40,7 @@ button{
 01A208
 
 ## 의뢰서
-### 단독 박스
+### 작성
 proposal_box{
    width : 650px;
    height : 875px;
