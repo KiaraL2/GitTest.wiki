@@ -94,25 +94,21 @@ box {
 
 
 ## Size
-로고
-.logo {
+로고 {
   width: 130px;
   height: 130px;
 }
 
-헤더
-.header {
+헤더 {
   width: 1000px;
   height: 290px;
 }
 
-입력창
-.input-field {
+입력창 {
   height: 40px;
 }
 
-버튼
-.button {
+버튼 {
   width: 140px;
   height: 40px;
   border-radius: 10px;
