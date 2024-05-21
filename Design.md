@@ -102,6 +102,25 @@ cost{
    bold;
 }
 
+## 작성완료 페이지
+compImg{
+	width : 150px;
+	height : 150px;
+}
+compMsg{
+	font-size : 36px;
+	font-weight : bold;
+}
+button{
+	width : 140px;
+	height : 40px;
+	border-radius : 20%;
+	background-color : #4CAF50;
+	font-size : 18px;
+	color : #FFFFFF;
+	margin : 15px;
+}
+
 # 요소별
 ## Colour
 ###  메인색상(브랜드 로고)
