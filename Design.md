@@ -60,11 +60,50 @@ button{
 
 ## 의뢰서
 ### 작성
-proposal_box{
+req_box{
    width : 650px;
    height : 875px;
    background-color : #F0F7F0;
    margin : 75px 75px 50px
+}
+### 조회(의뢰서) 박스
+req{
+   width : 450px;
+   height : 600px;
+   margin : 50px;
+}
+### 의뢰서 내용
+req_title{
+   font-size : 20px;
+   bold;
+}
+req_content{
+   font-size : 15px;
+}
+category{
+   font-size : 15px;
+}
+req_img{
+   width : 130px
+   height : 100px
+   margin : 10px;
+}
+req_content_bold{
+   font-size : 15px;
+   bold;
+}
+### 도착한 제안서 내용
+prop_box{
+   width : 350px;
+   height : 100px;
+   margin : 20px;
+}
+prop_img{
+   width : 50px;
+   height : 50px;
+}
+cost{
+   bold;
 }
 
 # 요소별
