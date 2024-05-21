@@ -37,12 +37,14 @@ login,logout,join,mypage{
 {
   width: 320px;
   height: 40px;
+ border-radius: 20px;
 }
 
 버튼
 {
   width: 100px;
   height: 40px;
+  border-radius: 20px;
 }
 
 ## 버튼
