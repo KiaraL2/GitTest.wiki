@@ -23,10 +23,17 @@ login,logout,join,mypage{
 }
 ## 검색박스
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/7cceda03-b15c-4b9a-9b45-056f453ab467)  
-Size : 700*200px
-border-color : 4CAF50
+search-box{
+Size : 700*200px;
+border-color : 4CAF50;
+}
 
 ## 버튼
+button{
+   size : 140*40px;
+   radius : 10%;
+   background-color : 01A208;
+}
 ### Size
 ### Font-size
 ### colour
@@ -68,8 +75,7 @@ box {
 h : 40px
 
 ### 버튼
-소 140*40px , radius : 10
-중 
+140*40px , radius : 10
 
 Color : 
 ### 검색박스
