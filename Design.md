@@ -39,6 +39,14 @@ button{
 ### colour
 01A208
 
+## 제안서
+### 단독 박스
+proposal_box{
+   width : 650px;
+   height : 875px;
+   background-color : F0F7F0;
+   margin : 75px 75px 50px
+}
 
 # 요소별
 ## Colour
