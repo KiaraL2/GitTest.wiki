@@ -1,6 +1,6 @@
 # 기능별
 ## Header
-logoimg {
+logoImg {
   width: 130px;
   height: 130px;
 }
