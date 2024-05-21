@@ -1,6 +1,73 @@
+# 기능별
+## Header
+녹녹 로고 사이즈 : 130*130
+### 헤더메뉴
+Size : 24
+
+선택된 메뉴 Bold
+
+### 헤더 텍스트
+![image](https://github.com/KiaraL2/GitTest/assets/169963553/10a3f758-cb4c-479b-8370-89f7819b16aa)  
+fontsize : 32  
+로그인,로그아웃,회원가입,마이페이지 : 16
+## 검색박스
+![image](https://github.com/KiaraL2/GitTest/assets/169963553/7cceda03-b15c-4b9a-9b45-056f453ab467)  
+Size : 700*200px
+border-color : 4CAF50
+
+## 버튼
+### Size
+### Font-size
+### colour
+01A208
+
+
+# 요소별
 ## Colour
 ###  메인색상(브랜드 로고)
 568A35
 ### input
 ### 박스
 F0F7F0
+### 버튼
+01A208
+### 회색 텍스트(진행중 or 인풋 내부)
+AFAEAE
+### 빨강(알림)
+FF1F00
+
+## Margin
+### 페이지 양옆 
+220px
+### 박스
+40px
+
+
+## Size
+### 로고
+130*130px
+### 헤더
+1000*290px
+### input
+h : 40px
+
+### 버튼
+소 140*40px , radius : 10
+중 
+
+Color : 
+### 검색박스
+전체 700*200px
+검색바 320*40px
+버튼 100*40px
+
+## font
+### 헤더메뉴
+Size : 24
+선택된 메뉴 Bold
+로그인,로그아웃,회원가입,마이페이지 : 16
+### 헤더 텍스트
+Size : 32
+### 완료페이지
+Size : 36
+Bold
