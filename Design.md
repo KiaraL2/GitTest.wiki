@@ -44,7 +44,7 @@ login,logout,join,mypage{
   width: 100px;
   height: 40px;
   border-radius: 20px;
-}
+}  
 
 ## 버튼
 button{
@@ -52,7 +52,7 @@ button{
    height : 40px;
    radius : 10%;
    background-color : #01A208;
-}
+}  
 
 ## 의뢰서
 ### 작성
@@ -61,56 +61,56 @@ req_box{
    height : 875px;
    background-color : #F0F7F0;
    margin : 75px 75px 50px
-}
+}  
 ### 조회(의뢰서) 박스
 req{
    width : 450px;
    height : 600px;
    margin : 50px;
-}
+}  
 ### 의뢰서 내용
 req_title{
    font-size : 20px;
    bold;
-}
+}  
 req_content{
    font-size : 15px;
-}
+}  
 category{
    font-size : 15px;
-}
+}  
 req_img{
    width : 130px
    height : 100px
    margin : 10px;
-}
+}  
 req_content_bold{
    font-size : 15px;
    bold;
-}
+}  
 ### 도착한 제안서 내용
 prop_box{
    width : 350px;
    height : 100px;
    margin : 20px;
-}
+}  
 prop_img{
    width : 50px;
    height : 50px;
-}
+}  
 cost{
    bold;
-}
+}  
 
 ## 작성완료 페이지
 compImg{
 	width : 150px;
 	height : 150px;
-}
+}  
 compMsg{
 	font-size : 36px;
 	font-weight : bold;
-}
+}  
 button{
 	width : 140px;
 	height : 40px;
@@ -119,7 +119,7 @@ button{
 	font-size : 18px;
 	color : #FFFFFF;
 	margin : 15px;
-}
+}  
 
 # 요소별
 ## Colour
