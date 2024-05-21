@@ -23,8 +23,6 @@ login,logout,join,mypage{
 }
 ## 검색박스
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/7cceda03-b15c-4b9a-9b45-056f453ab467)  
-search-box{
-
 검색전체창
 {
   position: absolute;
