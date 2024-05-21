@@ -7,20 +7,19 @@ logoImg {
   top: 80px;
 }
 ### 헤더메뉴
-header-menu{
-font-size : 24;
-bold
+header_menu{
+  font-size : 24;
+  bold
 }
-
-
 ### 헤더 타이틀
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/10a3f758-cb4c-479b-8370-89f7819b16aa)  
-header-title{
+header_title{
    font-size : 32;
 }
 login,logout,join,mypage{
    font-size : 16;
 }
+
 ## 검색박스
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/7cceda03-b15c-4b9a-9b45-056f453ab467)  
 검색전체창
@@ -49,14 +48,11 @@ login,logout,join,mypage{
 
 ## 버튼
 button{
-   size : 140*40px;
+   width : 140px;
+   height : 40px;
    radius : 10%;
    background-color : #01A208;
 }
-### Size
-### Font-size
-### colour
-01A208
 
 ## 의뢰서
 ### 작성
