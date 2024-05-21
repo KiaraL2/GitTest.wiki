@@ -7,17 +7,19 @@ logoImg {
   top: 80px;
 }
 ### 헤더메뉴
-Size : 24
+header-menu{
+font-size : 24;
+bold
+}
 
-선택된 메뉴 Bold
 
 ### 헤더 타이틀
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/10a3f758-cb4c-479b-8370-89f7819b16aa)  
 header-title{
-   font-size : 32  
+   font-size : 32;
 }
 login,logout,join,mypage{
-   font-size : 16
+   font-size : 16;
 }
 ## 검색박스
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/7cceda03-b15c-4b9a-9b45-056f453ab467)  
