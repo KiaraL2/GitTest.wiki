@@ -11,10 +11,14 @@ Size : 24
 
 선택된 메뉴 Bold
 
-### 헤더 텍스트
+### 헤더 타이틀
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/10a3f758-cb4c-479b-8370-89f7819b16aa)  
-fontsize : 32  
-로그인,로그아웃,회원가입,마이페이지 : 16
+header-title{
+   font-size : 32  
+}
+login,logout,join,mypage{
+   font-size : 16
+}
 ## 검색박스
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/7cceda03-b15c-4b9a-9b45-056f453ab467)  
 Size : 700*200px
