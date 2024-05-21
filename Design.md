@@ -37,10 +37,15 @@ AFAEAE
 FF1F00
 
 ## Margin
-### 페이지 양옆 
-220px
-### 박스
-40px
+
+페이지 양옆 {
+margin-left: 220px;
+margin-right: 220px;
+}
+
+box {
+  margin : 40px auto;
+}
 
 
 ## Size
