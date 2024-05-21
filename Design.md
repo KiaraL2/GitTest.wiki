@@ -22,7 +22,7 @@ login,logout,join,mypage{
 
 ## 검색박스
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/7cceda03-b15c-4b9a-9b45-056f453ab467)  
-검색전체창
+검색전체테두리
 {
   position: absolute;
   width: 700px;
