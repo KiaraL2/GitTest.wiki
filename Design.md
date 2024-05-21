@@ -71,7 +71,7 @@ req{
 ### 의뢰서 내용
 req_title{
    font-size : 20px;
-   bold;
+	font-weight : bold;
 }  
 req_content{
    font-size : 15px;
@@ -86,7 +86,7 @@ req_img{
 }  
 req_content_bold{
    font-size : 15px;
-   bold;
+	font-weight : bold;
 }  
 ### 도착한 제안서 내용
 prop_box{
@@ -99,7 +99,7 @@ prop_img{
    height : 50px;
 }  
 cost{
-   bold;
+	font-weight : bold;
 }  
 
 ## 작성완료 페이지
