@@ -94,17 +94,34 @@ box {
 
 
 ## Size
-### 로고
-130*130px
-### 헤더
-1000*290px
-### input
-h : 40px
+로고
+.logo {
+  width: 130px;
+  height: 130px;
+}
 
-### 버튼
-140*40px , radius : 10
+헤더
+.header {
+  width: 1000px;
+  height: 290px;
+}
 
-Color : 
+입력창
+.input-field {
+  height: 40px;
+}
+
+버튼
+.button {
+  width: 140px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+색상
+.color {
+
+}
 
 
 
