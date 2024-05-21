@@ -106,7 +106,9 @@ height: 40px;
 left: calc(50% - 320px/2 - 111px);
 top: 420px;
 
-버튼 100*40px
+버튼
+width: 100px;
+height: 40px;
 
 
 ## font
