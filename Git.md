@@ -1,5 +1,4 @@
-## Git
-### Commit 컨벤션
+## Commit 컨벤션
 ![image](https://github.com/KiaraL2/GitTest/assets/127313503/02b141aa-b3e1-4a2b-90e3-292f6e4925e5)
 ```bash
 feat: 로그인 기능 구현
@@ -39,7 +38,7 @@ git bash 실행<br>
 ```bash
 git config --global commit.template .gitmessage.txt
 ```
-### Labels 양식
+## Labels 양식
 ![image](https://github.com/KiaraL2/GitTest/assets/127313503/ccfe9eb5-266d-4d9e-877d-4b078ee3ee8e)
 ```json
 [
