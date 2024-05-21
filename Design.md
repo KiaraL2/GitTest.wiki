@@ -24,8 +24,27 @@ login,logout,join,mypage{
 ## 검색박스
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/7cceda03-b15c-4b9a-9b45-056f453ab467)  
 search-box{
-Size : 700*200px;
-border-color : #4CAF50;
+
+검색전체창
+{
+  position: absolute;
+  width: 700px;
+  height: 200px;
+
+  border-radius: 30px;
+  border-color : #4CAF50;
+}
+
+검색미니창
+{
+  width: 320px;
+  height: 40px;
+}
+
+버튼
+{
+  width: 100px;
+  height: 40px;
 }
 
 ## 버튼
@@ -87,27 +106,7 @@ h : 40px
 
 Color : 
 
-/* 검색전체창 */
-{
-  position: absolute;
-  width: 700px;
-  height: 200px;
 
-  border: 3px solid #4CAF50;
-  border-radius: 30px;
-}
-
-/* 검색미니창 */
-{
-  width: 320px;
-  height: 40px;
-}
-
-/* 버튼 */
-{
-  width: 100px;
-  height: 40px;
-}
 
 
 ## font
