@@ -25,14 +25,14 @@ login,logout,join,mypage{
 ![image](https://github.com/KiaraL2/GitTest/assets/169963553/7cceda03-b15c-4b9a-9b45-056f453ab467)  
 search-box{
 Size : 700*200px;
-border-color : 4CAF50;
+border-color : #4CAF50;
 }
 
 ## 버튼
 button{
    size : 140*40px;
    radius : 10%;
-   background-color : 01A208;
+   background-color : #01A208;
 }
 ### Size
 ### Font-size
