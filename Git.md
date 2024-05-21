@@ -38,6 +38,7 @@ git bash 실행<br>
 ```bash
 git config --global commit.template .gitmessage.txt
 ```
+<br><br><br><br>
 ## Labels 양식
 ![image](https://github.com/KiaraL2/GitTest/assets/127313503/ccfe9eb5-266d-4d9e-877d-4b078ee3ee8e)
 ```json
