@@ -39,7 +39,7 @@ button{
 ### colour
 01A208
 
-## 제안서
+## 의뢰서
 ### 단독 박스
 proposal_box{
    width : 650px;
