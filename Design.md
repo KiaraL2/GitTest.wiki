@@ -63,7 +63,7 @@ button{
 proposal_box{
    width : 650px;
    height : 875px;
-   background-color : F0F7F0;
+   background-color : #F0F7F0;
    margin : 75px 75px 50px
 }
 
